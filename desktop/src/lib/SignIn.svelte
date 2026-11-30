@@ -29,7 +29,7 @@
     <h1>Sign in with a token</h1>
     <p class="muted">
       Make one in the EMX web client under Settings, Developer API, with the <span class="mono">mail:write</span> scope.
-      It stays on this computer, readable by you alone.
+      It is kept in your system keychain (in a file only readable by you, where there is no keychain).
     </p>
     <label>
       <span class="muted small">Token</span>
