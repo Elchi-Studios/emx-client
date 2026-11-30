@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Desktop app: `npm run dev` in a plain browser uses a stand-in for the
+  native side with sample mail and drafts (never part of a build), and the
+  sign-in text says the token is kept in the system keychain.
 - Desktop app: installers for Windows (NSIS), macOS (universal DMG) and
   Linux (AppImage and .deb), built on all three systems for every pull
   request and put in a draft release by `release.yml` on a `desktop-v*` tag, with the
